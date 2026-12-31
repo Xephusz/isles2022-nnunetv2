@@ -1,0 +1,8 @@
+# Install PyTorch FIRST, using the CUDA build that matches your NVIDIA driver (https://pytorch.org/get-started/locally/).
+# Then:  pip install -r requirements.txt
+nnunetv2
+nibabel
+scipy
+SimpleITK
+numpy
+matplotlib

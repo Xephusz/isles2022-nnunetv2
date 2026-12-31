@@ -1,0 +1,23 @@
+# data, models and outputs - never commit these
+predictions/
+figures/
+colab_pack/
+nnunet_data/
+*.nii
+*.nii.gz
+*.pth
+*.safetensors
+*.zip
+*.tar
+cv_summary.csv
+volume_bins.csv
+metrics.csv
+train_log.txt
+
+# python / editors
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
